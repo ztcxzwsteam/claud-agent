@@ -1,0 +1,59 @@
+/* CloudMall 云选智能客服设计系统 Token 与 Element Plus 暖橙主题覆写 */
+:root {
+  /* 画布与表面色 */
+  --cm-bg: #f6f5f2;
+  --cm-bg-subtle: #efede8;
+  --cm-surface: #ffffff;
+  --cm-surface-hover: #faf9f6;
+  --cm-surface-glass: rgba(255, 255, 255, 0.88);
+
+  /* 主品牌色：电商活力暖橙 */
+  --cm-primary: #ff6a00;
+  --cm-primary-hover: #e85d00;
+  --cm-primary-gradient: linear-gradient(135deg, #ff7a18 0%, #ff5000 100%);
+  --cm-primary-soft: #fff4ec;
+  --cm-primary-soft-hover: #ffe8d6;
+  --cm-primary-border: #ffd7ba;
+
+  /* 辅助对比色 */
+  --cm-dark: #1c1917;
+  --cm-dark-soft: #292524;
+  --cm-blue: #2563eb;
+  --cm-blue-soft: #eff6ff;
+  --cm-emerald: #10b981;
+  --cm-emerald-soft: #ecfdf5;
+  --cm-amber: #d97706;
+  --cm-amber-soft: #fffbeb;
+  --cm-rose: #e11d48;
+  --cm-rose-soft: #fff1f2;
+
+  /* 文本色阶 */
+  --cm-text-primary: #1c1917;
+  --cm-text-regular: #44403c;
+  --cm-text-secondary: #78716c;
+  --cm-text-muted: #a8a29e;
+
+  /* 边框与阴影 */
+  --cm-border: #ece9e2;
+  --cm-border-strong: #dfd9ce;
+  --cm-shadow-sm: 0 2px 8px rgba(28, 25, 23, 0.04);
+  --cm-shadow-md: 0 6px 24px rgba(28, 25, 23, 0.06);
+  --cm-shadow-orange: 0 8px 20px rgba(255, 106, 0, 0.22);
+
+  /* 圆角体系 */
+  --cm-radius-sm: 8px;
+  --cm-radius-md: 12px;
+  --cm-radius-lg: 16px;
+  --cm-radius-xl: 20px;
+
+  /* Element Plus 主色调覆写 */
+  --el-color-primary: #ff6a00;
+  --el-color-primary-light-3: #ff964d;
+  --el-color-primary-light-5: #ffb480;
+  --el-color-primary-light-7: #ffd2b3;
+  --el-color-primary-light-8: #ffe1cc;
+  --el-color-primary-light-9: #fff2e8;
+  --el-color-primary-dark-2: #cc5500;
+  --el-border-color-light: #ece9e2;
+  --el-border-radius-base: 10px;
+}
